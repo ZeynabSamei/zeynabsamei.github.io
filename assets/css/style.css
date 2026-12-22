@@ -35,7 +35,7 @@ body {
   color: var(--ink);
   font-family: var(--font-body);
   font-size: 16px;
-  line-height: 1.2;
+  line-height: 1.7;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -1417,5 +1417,337 @@ input:focus-visible {
 
   a {
     color: #000;
+  }
+}
+/* =========================================
+   Compact spacing adjustments
+   Keeps the original visual design and fonts
+   ========================================= */
+
+/* Overall text rhythm */
+body {
+  line-height: 1.55;
+}
+
+/* Reduce vertical space between major sections */
+.content-section {
+  padding: 68px 0;
+}
+
+.section-heading {
+  margin-bottom: 28px;
+}
+
+.section-index {
+  margin-bottom: 8px;
+}
+
+.section-subtitle {
+  margin-top: 9px;
+  line-height: 1.5;
+}
+
+/* Hero area */
+.hero {
+  padding: 66px 0 72px;
+}
+
+.eyebrow {
+  margin-bottom: 17px;
+}
+
+.hero-role {
+  margin-top: 14px;
+}
+
+.hero-affiliation {
+  line-height: 1.5;
+}
+
+.hero-intro {
+  margin: 19px 0 22px;
+  line-height: 1.6;
+}
+
+.hero-socials {
+  margin-top: 24px;
+}
+
+.profile-card {
+  padding: 25px;
+}
+
+.profile-monogram {
+  margin-bottom: 20px;
+}
+
+.profile-label {
+  margin-bottom: 9px;
+}
+
+.profile-card-content p:not(.profile-label) {
+  padding: 7px 0;
+  line-height: 1.45;
+}
+
+.profile-card-footer {
+  margin-top: 16px;
+  padding-top: 13px;
+}
+
+/* About section and paragraphs */
+.lead-text {
+  line-height: 1.38;
+}
+
+.section-body {
+  line-height: 1.62;
+}
+
+.section-body p {
+  margin-bottom: 11px;
+}
+
+.about-grid {
+  gap: 48px;
+}
+
+/* Research cards */
+.research-grid,
+.teaching-grid,
+.skills-grid,
+.education-grid {
+  gap: 16px;
+}
+
+.research-card,
+.teaching-card,
+.education-card,
+.skill-group {
+  padding: 24px;
+}
+
+.card-icon {
+  margin-bottom: 16px;
+}
+
+.research-card h3,
+.teaching-card h3 {
+  margin-bottom: 8px;
+  line-height: 1.35;
+}
+
+.research-card p {
+  line-height: 1.58;
+}
+
+.tag-list {
+  margin-top: 16px;
+}
+
+/* Publications: reduce space between entries and text lines */
+.publication-toolbar {
+  margin-bottom: 18px;
+}
+
+.publication-item {
+  gap: 20px;
+  padding: 19px 0;
+}
+
+.publication-details h3 {
+  margin-bottom: 6px;
+  line-height: 1.4;
+}
+
+.authors {
+  margin-bottom: 3px;
+  line-height: 1.5;
+}
+
+.venue {
+  line-height: 1.5;
+}
+
+.publication-link {
+  margin-top: 7px;
+}
+
+.publication-note {
+  margin-top: 18px;
+}
+
+/* Experience timeline */
+.timeline {
+  gap: 23px;
+}
+
+.timeline-content h3 {
+  line-height: 1.35;
+}
+
+.timeline-org {
+  margin-bottom: 7px;
+  line-height: 1.45;
+}
+
+.timeline-content > p:last-child {
+  line-height: 1.58;
+}
+
+/* Projects */
+.project-strip {
+  margin-top: 42px;
+  padding: 27px;
+}
+
+.project-strip > h3 {
+  margin-bottom: 18px;
+}
+
+.project-grid {
+  gap: 18px;
+}
+
+.project-item h4 {
+  margin: 9px 0 5px;
+}
+
+.project-item p {
+  line-height: 1.55;
+}
+
+/* Teaching */
+.teaching-label {
+  margin-bottom: 17px;
+}
+
+.teaching-card-top {
+  margin-bottom: 15px;
+}
+
+.teaching-card p {
+  line-height: 1.58;
+}
+
+.previous-teaching {
+  margin-top: 25px;
+  padding: 22px 25px;
+}
+
+.previous-teaching h3 {
+  margin-bottom: 9px;
+}
+
+.previous-teaching p {
+  margin: 4px 0;
+  line-height: 1.5;
+}
+
+/* Education */
+.education-degree {
+  margin-bottom: 9px;
+  line-height: 1.3;
+}
+
+.education-institution {
+  line-height: 1.5;
+}
+
+.education-years {
+  margin: 8px 0 17px;
+}
+
+.thesis-title {
+  line-height: 1.55;
+}
+
+/* Skills and honors */
+.skill-group h3 {
+  margin: 10px 0 6px;
+}
+
+.skill-group p,
+.honor-item p {
+  line-height: 1.58;
+}
+
+.honor-item h3 {
+  line-height: 1.35;
+}
+
+.honors-grid {
+  gap: 20px;
+}
+
+/* Contact and footer */
+.contact-section {
+  padding: 66px 0;
+}
+
+.contact-copy > p:not(.section-index) {
+  margin: 16px 0 22px;
+  line-height: 1.65;
+}
+
+.contact-row {
+  padding: 14px 0;
+}
+
+.contact-row span span {
+  line-height: 1.45;
+}
+
+.site-footer {
+  padding: 19px 0;
+}
+
+/* Responsive spacing */
+@media (max-width: 760px) {
+  .content-section {
+    padding: 48px 0;
+  }
+
+  .hero {
+    padding: 48px 0 52px;
+  }
+
+  .hero-grid {
+    gap: 30px;
+  }
+
+  .about-grid {
+    gap: 20px;
+  }
+
+  .publication-item {
+    padding: 17px 0;
+  }
+
+  .timeline {
+    gap: 22px;
+  }
+
+  .project-strip {
+    margin-top: 30px;
+    padding: 22px;
+  }
+
+  .contact-section {
+    padding: 48px 0;
+  }
+
+  .contact-grid {
+    gap: 30px;
+  }
+}
+
+@media (max-width: 420px) {
+  .content-section {
+    padding: 42px 0;
+  }
+
+  .hero {
+    padding: 42px 0;
   }
 }
