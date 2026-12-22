@@ -1,6 +1,6 @@
 # Zeynab Samei — Academic Website
 
-A responsive, single-page academic website inspired by the clean, text-focused structure of https://malizad.github.io/. All main sections share one stylesheet and navigation system; legacy page URLs redirect to the corresponding section to avoid inconsistent layouts.
+A responsive, single-page academic website. All main sections share one stylesheet and navigation system; legacy page URLs redirect to the corresponding section to avoid inconsistent layouts.
 
 ## Publish to GitHub Pages
 1. Download and extract this ZIP.
