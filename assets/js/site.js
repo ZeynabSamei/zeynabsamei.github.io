@@ -1,12 +1,26 @@
-document.addEventListener("DOMContentLoaded", function () {
+document.addEventListener("DOMContentLoaded", () => {
+  document.querySelectorAll(".year").forEach((el) => {
+    el.textContent = new Date().getFullYear();
+  });
+
   const toggle = document.querySelector(".menu-toggle");
-  const nav = document.querySelector(".site-nav");
+  const nav = document.querySelector(".nav");
   if (toggle && nav) {
-    toggle.addEventListener("click", function () {
-      const open = nav.classList.toggle("open");
-      toggle.setAttribute("aria-expanded", String(open));
+    toggle.addEventListener("click", () => {
+      const isOpen = nav.classList.toggle("open");
+      toggle.setAttribute("aria-expanded", String(isOpen));
     });
   }
-  const year = document.getElementById("year");
-  if (year) year.textContent = new Date().getFullYear();
+
+  const search = document.querySelector("#pub-search");
+  const list = document.querySelector("#publication-list");
+  if (search && list) {
+    const items = Array.from(list.querySelectorAll(".publication-item"));
+    search.addEventListener("input", () => {
+      const query = search.value.trim().toLowerCase();
+      items.forEach((item) => {
+        item.hidden = !item.textContent.toLowerCase().includes(query);
+      });
+    });
+  }
 });
