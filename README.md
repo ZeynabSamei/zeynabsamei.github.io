@@ -1,20 +1,11 @@
 # Zeynab Samei — Academic Website
 
-Static academic website for GitHub Pages.
+A responsive, single-page academic website inspired by the clean, text-focused structure of https://malizad.github.io/. All main sections share one stylesheet and navigation system; legacy page URLs redirect to the corresponding section to avoid inconsistent layouts.
 
-## Contents
-- `index.html` — homepage
-- `research.html` — research interests and selected projects
-- `publications.html` — publication list with a simple client-side search
-- `teaching.html` — teaching experience and areas
-- `cv.html` — academic and professional CV overview
-- `contact.html` — academic contact details
-- `assets/css/style.css` — responsive styles
-- `assets/js/site.js` — mobile navigation, current year, publication search
-- `files/Zeynab_Samei_CV_2026.pdf` — downloadable CV
+## Publish to GitHub Pages
+1. Download and extract this ZIP.
+2. Copy the contents into the root of `ZeynabSamei/zeynabsamei.github.io`, replacing the old files.
+3. Commit and push to the `main` branch.
+4. Wait for GitHub Pages to publish, then hard-refresh the site.
 
-## Publish
-Upload the contents of this folder to the root of the repository `ZeynabSamei/zeynabsamei.github.io`, replacing the corresponding existing files. Keep the repository's GitHub Pages source configured to the `main` branch and root folder.
-
-## Before publishing
-Review current title/affiliation details and update any external profile links once you have their exact URLs. This version intentionally does not invent LinkedIn or Google Scholar links.
+The CV PDF is included in `files/`. External profile links point to the Google Scholar and LinkedIn URLs provided by Zeynab Samei.
