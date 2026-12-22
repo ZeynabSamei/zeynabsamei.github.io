@@ -1,48 +1,51 @@
-
 "use strict";
 
-document.addEventListener("DOMContentLoaded", () => {
+document.addEventListener("DOMContentLoaded", function () {
   // Mobile navigation
   const menuToggle = document.querySelector(".menu-toggle");
   const mainNav = document.querySelector("#main-nav");
 
+  function closeMenu() {
+    if (!menuToggle || !mainNav) return;
+
+    mainNav.classList.remove("is-open");
+    menuToggle.setAttribute("aria-expanded", "false");
+
+    const icon = menuToggle.querySelector("i");
+
+    if (icon) {
+      icon.classList.remove("fa-xmark");
+      icon.classList.add("fa-bars");
+    }
+  }
+
   if (menuToggle && mainNav) {
-    menuToggle.addEventListener("click", () => {
+    menuToggle.addEventListener("click", function () {
       const isOpen = mainNav.classList.toggle("is-open");
+
       menuToggle.setAttribute("aria-expanded", String(isOpen));
 
       const icon = menuToggle.querySelector("i");
+
       if (icon) {
         icon.classList.toggle("fa-bars", !isOpen);
         icon.classList.toggle("fa-xmark", isOpen);
       }
     });
 
-    mainNav.querySelectorAll("a").forEach((link) => {
-      link.addEventListener("click", () => {
-        mainNav.classList.remove("is-open");
-        menuToggle.setAttribute("aria-expanded", "false");
-
-        const icon = menuToggle.querySelector("i");
-        if (icon) {
-          icon.classList.add("fa-bars");
-          icon.classList.remove("fa-xmark");
-        }
-      });
+    mainNav.querySelectorAll("a").forEach(function (link) {
+      link.addEventListener("click", closeMenu);
     });
 
-    document.addEventListener("keydown", (event) => {
+    document.addEventListener("keydown", function (event) {
       if (event.key === "Escape") {
-        mainNav.classList.remove("is-open");
-        menuToggle.setAttribute("aria-expanded", "false");
+        closeMenu();
+      }
+    });
 
-        const icon = menuToggle.querySelector("i");
-        if (icon) {
-          icon.classList.add("fa-bars");
-          icon.classList.remove("fa-xmark");
-        }
-
-        menuToggle.focus();
+    window.addEventListener("resize", function () {
+      if (window.innerWidth > 760) {
+        closeMenu();
       }
     });
   }
@@ -57,20 +60,19 @@ document.addEventListener("DOMContentLoaded", () => {
       publicationList.querySelectorAll(".publication-item")
     );
 
-    searchInput.addEventListener("input", () => {
+    searchInput.addEventListener("input", function () {
       const query = searchInput.value.trim().toLowerCase();
       let visibleCount = 0;
 
-      publications.forEach((publication) => {
-        const searchableText = (
-          publication.innerText + " " +
-          (publication.dataset.search || "")
-        ).toLowerCase();
-
+      publications.forEach(function (publication) {
+        const searchableText = publication.textContent.toLowerCase();
         const matches = searchableText.includes(query);
+
         publication.hidden = !matches;
 
-        if (matches) visibleCount += 1;
+        if (matches) {
+          visibleCount += 1;
+        }
       });
 
       if (noPublications) {
@@ -79,8 +81,9 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  // Current year in the footer
+  // Automatically update the footer year
   const yearElement = document.querySelector("#current-year");
+
   if (yearElement) {
     yearElement.textContent = String(new Date().getFullYear());
   }
