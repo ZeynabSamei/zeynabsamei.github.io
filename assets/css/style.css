@@ -35,7 +35,7 @@ body {
   color: var(--ink);
   font-family: var(--font-body);
   font-size: 16px;
-  line-height: 1.7;
+  line-height: 1.2;
   -webkit-font-smoothing: antialiased;
 }
 
