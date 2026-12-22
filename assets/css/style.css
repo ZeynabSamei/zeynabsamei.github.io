@@ -35,7 +35,7 @@ body {
   color: var(--ink);
   font-family: var(--font-body);
   font-size: 16px;
-  line-height: 1.7;
+  line-height: 1.55;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -85,7 +85,7 @@ img {
 }
 
 .content-section {
-  padding: 96px 0;
+  padding: 68px 0;
 }
 
 .section-tinted {
@@ -94,11 +94,11 @@ img {
 
 .section-heading {
   max-width: 760px;
-  margin-bottom: 42px;
+  margin-bottom: 28px;
 }
 
 .section-index {
-  margin: 0 0 12px;
+  margin: 0 0 8px;
   color: var(--accent);
   font-size: 0.76rem;
   font-weight: 700;
@@ -117,14 +117,15 @@ img {
 }
 
 .section-subtitle {
-  margin: 15px 0 0;
+  margin: 9px 0 0;
   color: var(--muted);
   font-size: 1.02rem;
+  line-height: 1.5;
 }
 
 .section-divider {
   height: 1px;
-  margin: 30px 0;
+  margin: 24px 0;
   background: var(--line);
 }
 
@@ -220,7 +221,7 @@ img {
 .hero {
   position: relative;
   overflow: hidden;
-  padding: 88px 0 94px;
+  padding: 66px 0 72px;
   background:
     radial-gradient(
       circle at 90% 15%,
@@ -241,7 +242,7 @@ img {
   display: flex;
   align-items: center;
   gap: 10px;
-  margin: 0 0 24px;
+  margin: 0 0 17px;
   color: var(--accent);
   font-size: 0.78rem;
   font-weight: 700;
@@ -271,7 +272,7 @@ img {
 }
 
 .hero-role {
-  margin: 20px 0 4px;
+  margin: 14px 0 4px;
   color: var(--ink);
   font-size: 1.28rem;
   font-weight: 700;
@@ -281,15 +282,15 @@ img {
   margin: 0;
   color: var(--muted);
   font-size: 0.98rem;
-  line-height: 1.75;
+  line-height: 1.5;
 }
 
 .hero-intro {
   max-width: 660px;
-  margin: 27px 0 30px;
+  margin: 19px 0 22px;
   color: var(--ink-light);
   font-size: 1.04rem;
-  line-height: 1.85;
+  line-height: 1.6;
 }
 
 .hero-actions {
@@ -345,7 +346,7 @@ img {
   display: flex;
   flex-wrap: wrap;
   gap: 23px;
-  margin-top: 32px;
+  margin-top: 24px;
 }
 
 .hero-socials a {
@@ -369,7 +370,7 @@ img {
 
 .profile-card {
   overflow: hidden;
-  padding: 30px;
+  padding: 25px;
   border: 1px solid #e1e9e2;
   border-radius: 22px;
   background: rgba(255, 255, 255, 0.85);
@@ -380,7 +381,7 @@ img {
   display: grid;
   width: 112px;
   height: 112px;
-  margin: 0 auto 27px;
+  margin: 0 auto 20px;
   border: 1px solid #d5e2d9;
   border-radius: 50%;
   background: linear-gradient(145deg, #e7f0e9, #f5f2e8);
@@ -391,7 +392,7 @@ img {
 }
 
 .profile-label {
-  margin: 0 0 14px;
+  margin: 0 0 9px;
   color: var(--muted);
   font-size: 0.72rem;
   font-weight: 700;
@@ -400,10 +401,11 @@ img {
 
 .profile-card-content p:not(.profile-label) {
   margin: 0;
-  padding: 10px 0;
+  padding: 7px 0;
   border-bottom: 1px solid #edf0eb;
   color: var(--ink-light);
   font-size: 0.92rem;
+  line-height: 1.45;
 }
 
 .profile-card-content p:last-child {
@@ -412,8 +414,8 @@ img {
 
 .profile-card-footer {
   display: flex;
-  margin-top: 22px;
-  padding-top: 18px;
+  margin-top: 16px;
+  padding-top: 13px;
   align-items: center;
   gap: 9px;
   border-top: 1px solid var(--line);
@@ -434,24 +436,24 @@ img {
   display: grid;
   grid-template-columns: 0.9fr 1.1fr;
   align-items: start;
-  gap: 64px;
+  gap: 48px;
 }
 
 .lead-text {
   color: var(--ink);
   font-family: var(--font-heading);
   font-size: clamp(1.6rem, 3vw, 2.15rem);
-  line-height: 1.5;
+  line-height: 1.38;
 }
 
 .section-body {
   color: var(--ink-light);
   font-size: 0.98rem;
-  line-height: 1.85;
+  line-height: 1.62;
 }
 
 .section-body p {
-  margin: 0 0 19px;
+  margin: 0 0 11px;
 }
 
 .section-body p:last-child {
@@ -469,11 +471,11 @@ img {
 .research-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 20px;
+  gap: 16px;
 }
 
 .research-card {
-  padding: 30px;
+  padding: 24px;
   border: 1px solid var(--line);
   border-radius: var(--radius);
   background: var(--white);
@@ -493,7 +495,7 @@ img {
   display: grid;
   width: 48px;
   height: 48px;
-  margin-bottom: 22px;
+  margin-bottom: 16px;
   border-radius: 13px;
   background: var(--accent-light);
   color: var(--accent);
@@ -503,24 +505,24 @@ img {
 
 .research-card h3,
 .teaching-card h3 {
-  margin: 0 0 11px;
+  margin: 0 0 8px;
   color: var(--ink);
   font-size: 1.15rem;
-  line-height: 1.45;
+  line-height: 1.35;
 }
 
 .research-card p {
   margin: 0;
   color: var(--ink-light);
   font-size: 0.94rem;
-  line-height: 1.8;
+  line-height: 1.58;
 }
 
 .tag-list {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
-  margin-top: 22px;
+  margin-top: 16px;
 }
 
 .tag-list span {
@@ -536,7 +538,7 @@ img {
 
 .publication-toolbar {
   display: flex;
-  margin-bottom: 25px;
+  margin-bottom: 18px;
   align-items: center;
   justify-content: space-between;
   gap: 16px;
@@ -583,8 +585,8 @@ img {
 .publication-item {
   display: grid;
   grid-template-columns: 72px minmax(0, 1fr);
-  gap: 25px;
-  padding: 27px 0;
+  gap: 20px;
+  padding: 19px 0;
   border-bottom: 1px solid #e0e5df;
 }
 
@@ -600,18 +602,18 @@ img {
 }
 
 .publication-details h3 {
-  margin: 0 0 8px;
+  margin: 0 0 6px;
   color: var(--ink);
   font-size: 1.06rem;
   font-weight: 700;
-  line-height: 1.55;
+  line-height: 1.4;
 }
 
 .authors {
-  margin: 0 0 5px;
+  margin: 0 0 3px;
   color: var(--ink-light);
   font-size: 0.89rem;
-  line-height: 1.7;
+  line-height: 1.5;
 }
 
 .venue {
@@ -619,12 +621,12 @@ img {
   color: var(--muted);
   font-size: 0.85rem;
   font-style: italic;
-  line-height: 1.7;
+  line-height: 1.5;
 }
 
 .publication-link {
   display: inline-flex;
-  margin-top: 10px;
+  margin-top: 7px;
   align-items: center;
   gap: 7px;
   font-size: 0.82rem;
@@ -632,7 +634,7 @@ img {
 }
 
 .publication-note {
-  margin-top: 26px;
+  margin-top: 18px;
 }
 
 #no-publications {
@@ -648,7 +650,7 @@ img {
 .timeline {
   position: relative;
   display: grid;
-  gap: 32px;
+  gap: 23px;
 }
 
 .timeline::before {
@@ -698,35 +700,36 @@ img {
 .timeline-content h3 {
   margin: 0 0 4px;
   font-size: 1.08rem;
-  line-height: 1.5;
+  line-height: 1.35;
 }
 
 .timeline-org {
-  margin: 0 0 10px;
+  margin: 0 0 7px;
   color: var(--accent);
   font-size: 0.88rem;
   font-weight: 600;
+  line-height: 1.45;
 }
 
 .timeline-content > p:last-child {
   margin: 0;
   color: var(--ink-light);
   font-size: 0.92rem;
-  line-height: 1.8;
+  line-height: 1.58;
 }
 
 /* Projects */
 
 .project-strip {
-  margin-top: 65px;
-  padding: 32px;
+  margin-top: 42px;
+  padding: 27px;
   border: 1px solid var(--line);
   border-radius: var(--radius);
   background: var(--cream);
 }
 
 .project-strip > h3 {
-  margin: 0 0 24px;
+  margin: 0 0 18px;
   font-family: var(--font-heading);
   font-size: 1.55rem;
 }
@@ -734,7 +737,7 @@ img {
 .project-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 24px;
+  gap: 18px;
 }
 
 .project-item > i {
@@ -743,7 +746,7 @@ img {
 }
 
 .project-item h4 {
-  margin: 12px 0 7px;
+  margin: 9px 0 5px;
   font-size: 0.96rem;
 }
 
@@ -751,14 +754,14 @@ img {
   margin: 0;
   color: var(--ink-light);
   font-size: 0.84rem;
-  line-height: 1.75;
+  line-height: 1.55;
 }
 
 /* Teaching */
 
 .teaching-label {
   display: flex;
-  margin-bottom: 24px;
+  margin-bottom: 17px;
   align-items: center;
   gap: 10px;
   color: var(--accent);
@@ -769,11 +772,11 @@ img {
 .teaching-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 20px;
+  gap: 16px;
 }
 
 .teaching-card {
-  padding: 27px;
+  padding: 24px;
   border: 1px solid var(--line);
   border-radius: var(--radius);
   background: var(--white);
@@ -781,7 +784,7 @@ img {
 
 .teaching-card-top {
   display: flex;
-  margin-bottom: 21px;
+  margin-bottom: 15px;
   align-items: center;
   justify-content: space-between;
   gap: 12px;
@@ -808,25 +811,26 @@ img {
   margin: 0;
   color: var(--ink-light);
   font-size: 0.91rem;
-  line-height: 1.8;
+  line-height: 1.58;
 }
 
 .previous-teaching {
-  margin-top: 35px;
-  padding: 27px 30px;
+  margin-top: 25px;
+  padding: 22px 25px;
   border-left: 3px solid var(--accent);
   background: rgba(255, 255, 255, 0.75);
 }
 
 .previous-teaching h3 {
-  margin: 0 0 14px;
+  margin: 0 0 9px;
   font-size: 1.12rem;
 }
 
 .previous-teaching p {
-  margin: 6px 0;
+  margin: 4px 0;
   color: var(--ink-light);
   font-size: 0.92rem;
+  line-height: 1.5;
 }
 
 /* Education */
@@ -834,22 +838,22 @@ img {
 .education-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 20px;
+  gap: 16px;
 }
 
 .education-card {
-  padding: 27px;
+  padding: 24px;
   border: 1px solid var(--line);
   border-radius: var(--radius);
   background: var(--white);
 }
 
 .education-degree {
-  margin-bottom: 13px;
+  margin-bottom: 9px;
   font-family: var(--font-heading);
   font-size: 1.35rem;
   font-weight: 600;
-  line-height: 1.4;
+  line-height: 1.3;
 }
 
 .education-institution {
@@ -857,11 +861,11 @@ img {
   color: var(--accent);
   font-size: 0.9rem;
   font-weight: 600;
-  line-height: 1.7;
+  line-height: 1.5;
 }
 
 .education-years {
-  margin: 11px 0 24px;
+  margin: 8px 0 17px;
   color: var(--muted);
   font-size: 0.84rem;
 }
@@ -879,7 +883,7 @@ img {
   margin: 0;
   color: var(--ink-light);
   font-size: 0.88rem;
-  line-height: 1.75;
+  line-height: 1.55;
 }
 
 /* Skills */
@@ -887,11 +891,11 @@ img {
 .skills-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 20px;
+  gap: 16px;
 }
 
 .skill-group {
-  padding: 25px;
+  padding: 24px;
   border: 1px solid #e0e6df;
   border-radius: 13px;
   background: var(--white);
@@ -903,7 +907,7 @@ img {
 }
 
 .skill-group h3 {
-  margin: 13px 0 8px;
+  margin: 10px 0 6px;
   font-size: 1rem;
 }
 
@@ -911,7 +915,7 @@ img {
   margin: 0;
   color: var(--ink-light);
   font-size: 0.87rem;
-  line-height: 1.8;
+  line-height: 1.58;
 }
 
 /* Honors */
@@ -919,7 +923,7 @@ img {
 .honors-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 25px;
+  gap: 20px;
 }
 
 .honor-item {
@@ -942,20 +946,20 @@ img {
 .honor-item h3 {
   margin: 0 0 6px;
   font-size: 0.99rem;
-  line-height: 1.5;
+  line-height: 1.35;
 }
 
 .honor-item p {
   margin: 0;
   color: var(--ink-light);
   font-size: 0.88rem;
-  line-height: 1.8;
+  line-height: 1.58;
 }
 
 /* Contact */
 
 .contact-section {
-  padding: 88px 0;
+  padding: 66px 0;
   background: var(--ink);
   color: var(--white);
 }
@@ -976,10 +980,10 @@ img {
 }
 
 .contact-copy > p:not(.section-index) {
-  margin: 22px 0 28px;
+  margin: 16px 0 22px;
   color: #c7d4cf;
   font-size: 0.97rem;
-  line-height: 1.9;
+  line-height: 1.65;
 }
 
 .button-light {
@@ -999,7 +1003,7 @@ img {
 
 .contact-row {
   display: flex;
-  padding: 19px 0;
+  padding: 14px 0;
   align-items: center;
   gap: 16px;
   border-bottom: 1px solid rgba(255, 255, 255, 0.14);
@@ -1046,7 +1050,7 @@ img {
 .contact-row span span {
   color: #c7d4cf;
   font-size: 0.82rem;
-  line-height: 1.6;
+  line-height: 1.45;
 }
 
 .contact-arrow {
@@ -1058,7 +1062,7 @@ img {
 /* Footer */
 
 .site-footer {
-  padding: 25px 0;
+  padding: 19px 0;
   background: #192e2c;
   color: #b8c7c1;
 }
@@ -1130,7 +1134,7 @@ input:focus-visible {
   }
 
   .education-card {
-    padding: 25px;
+    padding: 24px;
   }
 
   .contact-grid {
@@ -1150,7 +1154,7 @@ input:focus-visible {
   }
 
   .content-section {
-    padding: 68px 0;
+    padding: 48px 0;
   }
 
   .nav-wrap {
@@ -1196,12 +1200,12 @@ input:focus-visible {
   }
 
   .hero {
-    padding: 64px 0 70px;
+    padding: 48px 0 52px;
   }
 
   .hero-grid {
     grid-template-columns: 1fr;
-    gap: 45px;
+    gap: 30px;
   }
 
   .hero h1 {
@@ -1218,12 +1222,12 @@ input:focus-visible {
   }
 
   .profile-card {
-    padding: 25px;
+    padding: 24px;
   }
 
   .about-grid {
     grid-template-columns: 1fr;
-    gap: 25px;
+    gap: 20px;
   }
 
   .research-grid,
@@ -1234,7 +1238,7 @@ input:focus-visible {
   }
 
   .research-card {
-    padding: 25px;
+    padding: 24px;
   }
 
   .publication-toolbar {
@@ -1253,7 +1257,7 @@ input:focus-visible {
   .publication-item {
     grid-template-columns: 48px minmax(0, 1fr);
     gap: 14px;
-    padding: 23px 0;
+    padding: 17px 0;
   }
 
   .publication-details h3 {
@@ -1261,7 +1265,7 @@ input:focus-visible {
   }
 
   .timeline {
-    gap: 29px;
+    gap: 22px;
   }
 
   .timeline::before {
@@ -1289,21 +1293,22 @@ input:focus-visible {
   }
 
   .project-strip {
-    padding: 24px;
+    margin-top: 30px;
+    padding: 22px;
   }
 
   .project-grid {
     grid-template-columns: 1fr;
-    gap: 24px;
+    gap: 18px;
   }
 
   .contact-section {
-    padding: 68px 0;
+    padding: 48px 0;
   }
 
   .contact-grid {
     grid-template-columns: 1fr;
-    gap: 42px;
+    gap: 30px;
   }
 
   .footer-inner {
@@ -1330,6 +1335,10 @@ input:focus-visible {
 
   .brand-name {
     font-size: 0.93rem;
+  }
+
+  .hero {
+    padding: 42px 0;
   }
 
   .hero-actions {
@@ -1417,337 +1426,5 @@ input:focus-visible {
 
   a {
     color: #000;
-  }
-}
-/* =========================================
-   Compact spacing adjustments
-   Keeps the original visual design and fonts
-   ========================================= */
-
-/* Overall text rhythm */
-body {
-  line-height: 1.55;
-}
-
-/* Reduce vertical space between major sections */
-.content-section {
-  padding: 68px 0;
-}
-
-.section-heading {
-  margin-bottom: 28px;
-}
-
-.section-index {
-  margin-bottom: 8px;
-}
-
-.section-subtitle {
-  margin-top: 9px;
-  line-height: 1.5;
-}
-
-/* Hero area */
-.hero {
-  padding: 66px 0 72px;
-}
-
-.eyebrow {
-  margin-bottom: 17px;
-}
-
-.hero-role {
-  margin-top: 14px;
-}
-
-.hero-affiliation {
-  line-height: 1.5;
-}
-
-.hero-intro {
-  margin: 19px 0 22px;
-  line-height: 1.6;
-}
-
-.hero-socials {
-  margin-top: 24px;
-}
-
-.profile-card {
-  padding: 25px;
-}
-
-.profile-monogram {
-  margin-bottom: 20px;
-}
-
-.profile-label {
-  margin-bottom: 9px;
-}
-
-.profile-card-content p:not(.profile-label) {
-  padding: 7px 0;
-  line-height: 1.45;
-}
-
-.profile-card-footer {
-  margin-top: 16px;
-  padding-top: 13px;
-}
-
-/* About section and paragraphs */
-.lead-text {
-  line-height: 1.38;
-}
-
-.section-body {
-  line-height: 1.62;
-}
-
-.section-body p {
-  margin-bottom: 11px;
-}
-
-.about-grid {
-  gap: 48px;
-}
-
-/* Research cards */
-.research-grid,
-.teaching-grid,
-.skills-grid,
-.education-grid {
-  gap: 16px;
-}
-
-.research-card,
-.teaching-card,
-.education-card,
-.skill-group {
-  padding: 24px;
-}
-
-.card-icon {
-  margin-bottom: 16px;
-}
-
-.research-card h3,
-.teaching-card h3 {
-  margin-bottom: 8px;
-  line-height: 1.35;
-}
-
-.research-card p {
-  line-height: 1.58;
-}
-
-.tag-list {
-  margin-top: 16px;
-}
-
-/* Publications: reduce space between entries and text lines */
-.publication-toolbar {
-  margin-bottom: 18px;
-}
-
-.publication-item {
-  gap: 20px;
-  padding: 19px 0;
-}
-
-.publication-details h3 {
-  margin-bottom: 6px;
-  line-height: 1.4;
-}
-
-.authors {
-  margin-bottom: 3px;
-  line-height: 1.5;
-}
-
-.venue {
-  line-height: 1.5;
-}
-
-.publication-link {
-  margin-top: 7px;
-}
-
-.publication-note {
-  margin-top: 18px;
-}
-
-/* Experience timeline */
-.timeline {
-  gap: 23px;
-}
-
-.timeline-content h3 {
-  line-height: 1.35;
-}
-
-.timeline-org {
-  margin-bottom: 7px;
-  line-height: 1.45;
-}
-
-.timeline-content > p:last-child {
-  line-height: 1.58;
-}
-
-/* Projects */
-.project-strip {
-  margin-top: 42px;
-  padding: 27px;
-}
-
-.project-strip > h3 {
-  margin-bottom: 18px;
-}
-
-.project-grid {
-  gap: 18px;
-}
-
-.project-item h4 {
-  margin: 9px 0 5px;
-}
-
-.project-item p {
-  line-height: 1.55;
-}
-
-/* Teaching */
-.teaching-label {
-  margin-bottom: 17px;
-}
-
-.teaching-card-top {
-  margin-bottom: 15px;
-}
-
-.teaching-card p {
-  line-height: 1.58;
-}
-
-.previous-teaching {
-  margin-top: 25px;
-  padding: 22px 25px;
-}
-
-.previous-teaching h3 {
-  margin-bottom: 9px;
-}
-
-.previous-teaching p {
-  margin: 4px 0;
-  line-height: 1.5;
-}
-
-/* Education */
-.education-degree {
-  margin-bottom: 9px;
-  line-height: 1.3;
-}
-
-.education-institution {
-  line-height: 1.5;
-}
-
-.education-years {
-  margin: 8px 0 17px;
-}
-
-.thesis-title {
-  line-height: 1.55;
-}
-
-/* Skills and honors */
-.skill-group h3 {
-  margin: 10px 0 6px;
-}
-
-.skill-group p,
-.honor-item p {
-  line-height: 1.58;
-}
-
-.honor-item h3 {
-  line-height: 1.35;
-}
-
-.honors-grid {
-  gap: 20px;
-}
-
-/* Contact and footer */
-.contact-section {
-  padding: 66px 0;
-}
-
-.contact-copy > p:not(.section-index) {
-  margin: 16px 0 22px;
-  line-height: 1.65;
-}
-
-.contact-row {
-  padding: 14px 0;
-}
-
-.contact-row span span {
-  line-height: 1.45;
-}
-
-.site-footer {
-  padding: 19px 0;
-}
-
-/* Responsive spacing */
-@media (max-width: 760px) {
-  .content-section {
-    padding: 48px 0;
-  }
-
-  .hero {
-    padding: 48px 0 52px;
-  }
-
-  .hero-grid {
-    gap: 30px;
-  }
-
-  .about-grid {
-    gap: 20px;
-  }
-
-  .publication-item {
-    padding: 17px 0;
-  }
-
-  .timeline {
-    gap: 22px;
-  }
-
-  .project-strip {
-    margin-top: 30px;
-    padding: 22px;
-  }
-
-  .contact-section {
-    padding: 48px 0;
-  }
-
-  .contact-grid {
-    gap: 30px;
-  }
-}
-
-@media (max-width: 420px) {
-  .content-section {
-    padding: 42px 0;
-  }
-
-  .hero {
-    padding: 42px 0;
   }
 }
