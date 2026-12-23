@@ -85,7 +85,7 @@ img {
 }
 
 .content-section {
-  padding: 68px 0;
+  padding: 48px 0;
 }
 
 .section-tinted {
@@ -94,7 +94,7 @@ img {
 
 .section-heading {
   max-width: 760px;
-  margin-bottom: 28px;
+  margin-bottom: 18px;
 }
 
 .section-index {
@@ -103,7 +103,7 @@ img {
   font-size: 0.76rem;
   font-weight: 700;
   letter-spacing: 0.15em;
-  line-height: 1.5;
+  line-height: 1.2;
 }
 
 .section-heading h2,
@@ -120,7 +120,7 @@ img {
   margin: 9px 0 0;
   color: var(--muted);
   font-size: 1.02rem;
-  line-height: 1.5;
+  line-height: 1.2;
 }
 
 .section-divider {
